@@ -128,6 +128,10 @@ Windows needs WinFsp and one extra rclone flag. See [WINDOWS.md](WINDOWS.md).
 
 ## [zurg's version history](https://github.com/debridmediamanager/zurg-public/wiki/History)
 
+## License
+
+The public release is free to use and to redistribute unmodified, app stores and bundles included. zurg is closed source. See [LICENSE](LICENSE).
+
 ---
 
 **More from DMM:** [Debrid Media Manager](https://debridmediamanager.com/) · [zurg](https://zurg.debridmediamanager.com/) · [rex](https://rex.debridmediamanager.com/) · [Docs](https://notes.debridmediamanager.com/) · [Sponsor](https://gatekeeper.debridmediamanager.com/) · [Discord](https://discord.com/invite/7u4YjMThXP) · [Reddit](https://www.reddit.com/r/debridmediamanager/)

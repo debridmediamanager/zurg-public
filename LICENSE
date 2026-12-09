@@ -1,0 +1,25 @@
+zurg public release license
+
+Copyright 2026 Ben Adrian Sarmiento (https://github.com/debridmediamanager/zurg-public)
+
+zurg is closed-source freeware. This license covers the public release: the
+binaries on this repository's Releases page, the container images at
+ghcr.io/debridmediamanager/zurg-public, and the files in this repository.
+
+You may, free of charge:
+
+1. Use the software for any lawful purpose, personal or commercial.
+2. Redistribute unmodified copies of the binaries and container images,
+   including inside app store packages, templates, charts and other bundles,
+   as long as this license comes with them or is linked from them.
+3. Copy, change and redistribute the configuration files, compose files and
+   scripts in this repository.
+
+You may not sell the binaries themselves, or modify, decompile or reverse
+engineer them except where the law allows it regardless of this license.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
