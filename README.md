@@ -25,7 +25,7 @@ This repository holds the public release and its quick-start files: `config.yml`
 
 [Release Cycle](https://github.com/debridmediamanager/zurg-public/wiki/Release-cycle)
 
-### Stable version: v1.0.1 (Public)
+### Stable version: v1.0.2 (Public)
 
 This repository documents the current release.
 
@@ -34,7 +34,7 @@ This repository documents the current release.
 ```sh
 docker pull ghcr.io/debridmediamanager/zurg-public:latest
 # or pin the release
-docker pull ghcr.io/debridmediamanager/zurg-public:v1.0.1
+docker pull ghcr.io/debridmediamanager/zurg-public:v1.0.2
 ```
 
 > The same build is also pushed to the old `zurg-testing` name, byte for byte, so existing installs keep pulling without a compose edit. New installs should use `zurg-public`.
