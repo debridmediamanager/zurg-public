@@ -10,9 +10,14 @@
   <a href="https://gatekeeper.debridmediamanager.com/">Sponsor</a>
 </p>
 
-zurg puts your Real-Debrid library in one folder that Plex, Jellyfin, Emby and Infuse read like a normal drive. Nothing downloads first or fills your disk. This repository is zurg's free public release for Real-Debrid. Sponsor nightlies add TorBox, AllDebrid, Premiumize, Debrid-Link, Offcloud and Usenet to the same folder. [The website](https://zurg.debridmediamanager.com/) shows the options.
+zurg makes your Real-Debrid library available over WebDAV. This public release is free for Real-Debrid. [Sponsor nightlies](https://zurg.debridmediamanager.com/) also support TorBox, AllDebrid, Premiumize, Debrid-Link, Offcloud and Usenet.
 
-zurg serves the folder over WebDAV. [rclone](https://rclone.org/) mounts it as a drive so Plex, Jellyfin and Emby can read it. Infuse can read WebDAV directly. This repository used to be called `zurg-testing`, and its old links still lead here.
+## Which Plex setup do you want?
+
+- **Keep Plex Media Server.** Follow the setup below. [rclone](https://rclone.org/) mounts zurg’s folders as a drive. Add the movies and shows folders to Plex alongside your local media. Jellyfin and Emby can read the same drive. Infuse can read WebDAV directly.
+- **Use the Plex apps without rclone or a mounted drive.** [rex](https://notes.debridmediamanager.com/rex/debrid-plex-tv/) serves the apps directly. You still run a server and a source that supplies the library. rex is free for personal use. [Using zurg as that source](https://notes.debridmediamanager.com/rex/with-zurg/) requires the sponsor nightly. The public build below supports the mounted setup.
+
+This repository used to be called `zurg-testing`. Its old links still lead here.
 
 This repository holds the public release and its quick-start files: `config.yml`, `docker-compose.yml`, `rclone.conf` and Plex update scripts. Download binaries from [Releases](https://github.com/debridmediamanager/zurg-public/releases).
 
